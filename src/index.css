@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+/* GLOBAL THEME OVERRIDES FOR DARK BLUE BACKGROUND & PINK LETTERS */
+html, body, #root {
+  background-color: #050a1d !important;
+  color: #f472b6 !important;
+}
+
+/* Card frames, components, and background wrappers as balanced темно-синий panels */
+.bg-white,
+.bg-slate-50,
+.bg-neutral-50,
+.bg-slate-100,
+.bg-neutral-100 {
+  background-color: #0e172e !important;
+  border-color: rgba(244, 114, 182, 0.25) !important;
+}
+
+/* Lighter/inner list elements and hover background elements */
+.bg-slate-50\/5,
+.hover\:bg-slate-50:hover,
+.hover\:bg-slate-100:hover,
+.bg-slate-50\/40,
+.bg-slate-50\/30,
+.bg-slate-50\/20,
+.bg-slate-50\/10 {
+  background-color: rgba(244, 114, 182, 0.08) !important;
+}
+
+/* Darker header blocks */
+.bg-slate-900,
+.bg-slate-950 {
+  background-color: #030612 !important;
+}
+
+/* Primary text to elegant shades of pink/rose */
+.text-slate-950,
+.text-slate-900,
+.text-slate-800,
+.text-slate-700,
+.text-neutral-900,
+.text-neutral-800,
+.text-gray-900,
+.text-gray-800,
+.text-black {
+  color: #f472b6 !important; /* Розовый (Pink) */
+}
+
+/* Supporting texts to pastel rose */
+.text-slate-600,
+.text-slate-500,
+.text-neutral-600,
+.text-neutral-500,
+.text-gray-600,
+.text-gray-500 {
+  color: #fbcfe8 !important; /* Light pastel pink */
+}
+
+/* Subtle labels */
+.text-slate-400,
+.text-slate-300,
+.text-neutral-400,
+.text-neutral-300 {
+  color: rgba(244, 114, 182, 0.6) !important;
+}
+
+/* Elements that are white text become very light pink */
+.text-white {
+  color: #fdf2f8 !important;
+}
+
+/* Interactive form inputs, select options, and textareas */
+input, select, textarea {
+  background-color: #090e1f !important;
+  color: #f472b6 !important;
+  border-color: rgba(244, 114, 182, 0.35) !important;
+}
+
+option {
+  background-color: #050a1d !important;
+  color: #f472b6 !important;
+}
+
+/* Highlight borders using pink opacity */
+.border-slate-100,
+.border-slate-150,
+.border-slate-200,
+.border-slate-300,
+.border,
+.border-b,
+.border-t,
+.divide-y,
+.border-dashed {
+  border-color: rgba(244, 114, 182, 0.18) !important;
+}
+
+/* Styled active primary navigation and highlights */
+.bg-slate-950.text-white,
+.bg-slate-950.text-white * {
+  background-color: #db2777 !important; /* deep pink active background */
+  color: #ffffff !important;
+}
+
+/* Hover scales and link custom transitions */
+a, button {
+  transition: all 0.2s ease-in-out;
+}
+
+/* Customized micro utilities and smooth page-fade transition animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.45s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes spinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spinSlow 12s linear infinite;
+}
+
+/* Chrome/Safari Custom Scrollbars for beautiful results */
+.scrollbar-thin::-webkit-scrollbar {
+  width: 5px;
+}
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: #db2777;
+  border-radius: 4px;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb:hover {
+  background: #be185d;
+}

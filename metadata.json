@@ -1,0 +1,10 @@
+{
+  "name": "ЧАЧ ТАРАЧ ЗАМАНБАП",
+  "description": "Виртуалдык чач жасалгасын кийгизип көрүү (try-on) жана жасалма интеллект (AI) чач кеңешчиси бар заманбап чач тарач.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
